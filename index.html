@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meta Paid Tools</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#07152e,#101d45,#24134a);
+color:white;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:10px;
+}
+
+.container{
+width:100%;
+max-width:540px;
+background:#101e3b;
+border:1px solid #526bb2;
+border-radius:17px;
+overflow:hidden;
+}
+
+.header{
+background:linear-gradient(110deg,#0755c7,#6935c6,#078eae);
+padding:20px 12px;
+text-align:center;
+}
+
+.header h1{
+font-size:25px;
+font-weight:900;
+letter-spacing:1px;
+}
+
+.header p{
+font-size:12px;
+color:#e5f5ff;
+margin-top:8px;
+letter-spacing:2px;
+}
+
+.content{padding:15px}
+
+.language{
+display:flex;
+gap:9px;
+margin-bottom:16px;
+}
+
+.language button{
+width:50%;
+padding:12px;
+border:1px solid #5876bc;
+background:#1a315b;
+color:#dceaff;
+border-radius:8px;
+font-weight:bold;
+font-size:14px;
+cursor:pointer;
+}
+
+.language button.active{
+background:linear-gradient(100deg,#2876ed,#8245db);
+color:white;
+border-color:#a5aaff;
+}
+
+.heading{
+font-size:16px;
+color:#63d9ff;
+font-weight:800;
+margin-bottom:12px;
+}
+
+.packages{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:11px;
+}
+
+.package{
+background:linear-gradient(145deg,#1a4380,#182b55);
+border:1px solid #5288ce;
+border-radius:11px;
+padding:16px 10px;
+text-align:center;
+}
+
+.package:nth-child(2){
+background:linear-gradient(145deg,#54358b,#282653);
+border-color:#9874db;
+}
+
+.package h3{
+font-size:15px;
+color:#ffffff;
+margin-bottom:12px;
+}
+
+.price{
+font-size:29px;
+font-weight:900;
+color:#65f0cf;
+margin-bottom:11px;
+}
+
+.package p{
+font-size:14px;
+color:#e2eaff;
+margin-top:5px;
+font-weight:bold;
+}
+
+.notice{
+margin-top:15px;
+border:1px solid #d29a42;
+border-radius:10px;
+overflow:hidden;
+}
+
+.notice-title{
+background:linear-gradient(90deg,#85521c,#bd812d);
+padding:13px;
+font-size:15px;
+font-weight:900;
+color:#fff9e9;
+}
+
+.notice-body{
+background:#202f4e;
+padding:13px;
+}
+
+.notice-item{
+display:flex;
+gap:9px;
+font-size:13px;
+line-height:1.6;
+color:#f0f4ff;
+margin-bottom:10px;
+}
+
+.notice-item:last-of-type{margin-bottom:0}
+
+.number{
+color:#6be4ff;
+font-weight:900;
+flex-shrink:0;
+}
+
+.warning{
+background:linear-gradient(100deg,#652d48,#57304d);
+border:1px solid #c16a8d;
+border-radius:7px;
+padding:12px;
+margin-top:12px;
+color:#ffe0ed;
+font-size:13px;
+line-height:1.6;
+}
+
+.footer{
+background:linear-gradient(90deg,#172c50,#32265b);
+border-top:1px solid #536b9f;
+text-align:center;
+padding:12px;
+color:#d6e8ff;
+font-size:12px;
+font-weight:bold;
+}
+
+.hidden{display:none}
+
+@media(max-height:740px){
+body{padding:5px}
+.header{padding:12px}
+.header h1{font-size:21px}
+.content{padding:10px}
+.language{margin-bottom:10px}
+.language button{padding:9px}
+.heading{margin-bottom:8px}
+.package{padding:11px 8px}
+.package h3{margin-bottom:7px}
+.price{font-size:25px;margin-bottom:7px}
+.notice{margin-top:9px}
+.notice-body{padding:9px}
+.notice-item{font-size:11.5px;line-height:1.4;margin-bottom:6px}
+.warning{font-size:11.5px;padding:8px;margin-top:8px}
+.footer{padding:8px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="header">
+<h1>🚀 META PAID TOOLS</h1>
+<p>✦ OFFICIAL PACKAGE & PRICE LIST ✦</p>
+</header>
+
+<main class="content">
+
+<div class="language">
+<button id="bnBtn" class="active" onclick="changeLang('bn')">🇧🇩 বাংলা</button>
+<button id="enBtn" onclick="changeLang('en')">🇬🇧 ENGLISH</button>
+</div>
+
+<div id="bn">
+
+<div class="heading">💎 প্যাকেজের মূল্য তালিকা</div>
+
+<div class="packages">
+
+<div class="package">
+<h3>🔹 ৭ দিনের প্যাকেজ</h3>
+<div class="price">৳২০০</div>
+<p>♾️ UNLIMITED</p>
+</div>
+
+<div class="package">
+<h3>🔹 ১৫ দিনের প্যাকেজ</h3>
+<div class="price">৳৩০০</div>
+<p>♾️ UNLIMITED</p>
+</div>
+
+</div>
+
+<div class="notice">
+<div class="notice-title">⚠️ গুরুত্বপূর্ণ নোটিশ ও শর্তাবলি</div>
+
+<div class="notice-body">
+
+<div class="notice-item">
+<span class="number">01.</span>
+আমাদের টুলে কোনো টেকনিক্যাল সমস্যা হলে আমরা তা সমাধান করে দেওয়ার চেষ্টা করব।
+</div>
+
+<div class="notice-item">
+<span class="number">02.</span>
+Meta কোম্পানির সার্ভার, সিস্টেম বা API-সংক্রান্ত সমস্যার জন্য আমরা দায়ী নই।
+</div>
+
+<div class="notice-item">
+<span class="number">03.</span>
+যারা আগে Free Trial ব্যবহার করে টুলটি সফলভাবে কাজ করতে দেখেছেন, শুধুমাত্র তারাই Paid Package কিনবেন।
+</div>
+
+<div class="notice-item">
+<span class="number">04.</span>
+বর্তমানে নতুন করে কোনো Free Trial দেওয়া হচ্ছে না।
+</div>
+
+<div class="notice-item">
+<span class="number">05.</span>
+Meta-এর সার্ভার বা পলিসি পরিবর্তনের কারণে ভবিষ্যতে সমস্যা হলে তার দায়ভার আমাদের নয়।
+</div>
+
+<div class="warning">
+❗ <b>বিশেষ সতর্কতা:</b> টুলটি সম্পূর্ণ নিজ দায়িত্ব ও ঝুঁকিতে কিনবেন। কেনার আগে সব শর্ত বুঝে সিদ্ধান্ত নিন।
+</div>
+
+</div>
+</div>
+</div>
+
+<div id="en" class="hidden">
+
+<div class="heading">💎 PACKAGE PRICING</div>
+
+<div class="packages">
+
+<div class="package">
+<h3>🔹 7 Days Package</h3>
+<div class="price">200 TK</div>
+<p>♾️ UNLIMITED</p>
+</div>
+
+<div class="package">
+<h3>🔹 15 Days Package</h3>
+<div class="price">300 TK</div>
+<p>♾️ UNLIMITED</p>
+</div>
+
+</div>
+
+<div class="notice">
+<div class="notice-title">⚠️ IMPORTANT NOTICE & TERMS</div>
+
+<div class="notice-body">
+
+<div class="notice-item">
+<span class="number">01.</span>
+If any technical issue occurs within our tool, we will do our best to fix it.
+</div>
+
+<div class="notice-item">
+<span class="number">02.</span>
+We are not responsible for problems caused by Meta's servers, systems, or APIs.
+</div>
+
+<div class="notice-item">
+<span class="number">03.</span>
+Only users who previously tested the tool through the Free Trial and confirmed it worked should purchase a Paid Package.
+</div>
+
+<div class="notice-item">
+<span class="number">04.</span>
+No new Free Trials are currently being provided.
+</div>
+
+<div class="notice-item">
+<span class="number">05.</span>
+We are not responsible for future issues caused by changes to Meta's servers or policies.
+</div>
+
+<div class="warning">
+❗ <b>IMPORTANT:</b> Purchase and use this tool entirely at your own risk. Please understand all terms before purchasing.
+</div>
+
+</div>
+</div>
+</div>
+
+</main>
+
+<footer class="footer">
+✦ ❤️ THANK YOU FOR YOUR SUPPORT ❤️ ✦
+</footer>
+
+</div>
+
+<script>
+function changeLang(lang){
+
+const bn=document.getElementById("bn");
+const en=document.getElementById("en");
+const bnBtn=document.getElementById("bnBtn");
+const enBtn=document.getElementById("enBtn");
+
+if(lang==="bn"){
+bn.classList.remove("hidden");
+en.classList.add("hidden");
+bnBtn.classList.add("active");
+enBtn.classList.remove("active");
+document.documentElement.lang="bn";
+}else{
+en.classList.remove("hidden");
+bn.classList.add("hidden");
+enBtn.classList.add("active");
+bnBtn.classList.remove("active");
+document.documentElement.lang="en";
+}
+}
+</script>
+
+</body>
+</html>
